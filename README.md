@@ -33,8 +33,8 @@ These analytical targets feed directly into the ML pipeline as training labels.
 **Data dependencies** (not included — see [Data](#data)):
 
 ```
-/data/dataset.csv                 # Morphological feature dataset (included)
-/data/Lam_NNN_pore_analysis.json  # Per-lamina pore JSON files (not included)
+/data/dataset.csv                                     # Morphological feature dataset (included)
+/data_per_lamina/analysis/Lam_NNN_pore_analysis.json  # Per-lamina pore JSON files (not included)
 ```
 
 ---
